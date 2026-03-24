@@ -1,0 +1,9 @@
+💰 1. Dashboard de preço do Bitcoin
+
+Ideia: Um painel simples mostrando o valor atual do Bitcoin
+
+Funcionalidades:
+
+Preço atual (em BRL e USD)
+Atualização automática a cada X segundos
+Mostrar variação (↑ ↓)
